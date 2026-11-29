@@ -81,6 +81,12 @@ Mod Organizer 2.5.2
 
 Original licenses, credits and restrictions continue to apply to their respective assets.
 
+## Reuse
+
+This software is provided “as is”, without warranty of any kind. You may use, modify, and distribute it, provided you credit SavageBulldogOG and include a link to this repository.
+
+[crispy_ModOrganizer2_stylesheets](https://github.com/SBDG-0/crispy_ModOrganizer2_stylesheets)
+
 ---
 
 made with ❤️ by SavageBulldogOG
